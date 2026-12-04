@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ujjwal Upadhyay</h1>
 <h3 align="center">A passionate Learner from India</h3>
-<img align="right" alt="coding" src="https://tse4.mm.bing.net/th/id/OIP._BCdB0Vd5yXcw9vEaX_UTQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" width="1000px">
+
 
 
 
